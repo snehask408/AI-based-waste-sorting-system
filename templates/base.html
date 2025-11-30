@@ -30,9 +30,11 @@
       integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
       crossorigin="anonymous"
     />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   </head>
 
   <body cz-shortcut-listen="true">
+    <div class="background"></div>
     <div
       class="d-flex flex-column flex-md-row align-items-center p-3 px-md-4 mb-3 bg-white border-bottom box-shadow"
     >
@@ -40,7 +42,7 @@
         <a href="/"> Waste sorting with AI </a> 
       </h5>
       <nav class="my-2 my-md-0 mr-md-3">
-        <img class = 'right' src="https://www.tbs-education.fr/content/uploads/sites/4/2020/02/1-logo-tbs-2019-rond-cmjn-fond-rouge.png" alt="image" width="80" height="80"/>
+        
       </nav>
     </div>
     <h4> <center> Upload your photo with white background to detect the type of waste to be sorted. </center></h4> 
@@ -55,35 +57,18 @@
       <footer class="pt-4 my-md-5 pt-md-5 border-top">
         <div class="row">
           <div class="col-6 col-md">
-            <h5>Links</h5>
+            <h5>Prepared by Sneha S K</h5>
+            <h6>Poojya Doddappa Appa College of Engineering, Kalaburagi</h6>
             <ul class="list-unstyled text-small">
               <li>
-                <a
-                  class="text-muted"
-                  href="https://github.com/13w13/AI-Waste-Sorting-Web-App-Pytorch"
-                  >Code on GitHub</a
-                >
+            
               </li>
             </ul>
           </div>
           <div class="col-6 col-md">
-            <h5>Resources</h5>
+            <h5></h5>
             <ul class="list-unstyled text-small">
-              <li>
-                <a
-                  class="text-muted"
-                  href="https://www.palletsprojects.com/p/flask/"
-                  >Flask</a
-                >
-              </li>
-              <li>
-                <a class="text-muted" href="https://pytorch.org/">Pytorch</a>
-              </li>
-              <li>
-                <a class="text-muted" href="https://pytorch.org/hub/"
-                  >Pytorch Hub</a
-                >
-              </li>
+              
             </ul>
         </div>
       </footer>

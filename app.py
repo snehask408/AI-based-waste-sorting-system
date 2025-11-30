@@ -1,8 +1,6 @@
 from flask import Flask, request, jsonify, render_template
 import base64, json
-from io import BytesIO
-from model import MyModel
-import numpy as np
+# from io import Bimport numpy as np
 import os
 from math import floor
 import json
